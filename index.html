@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediTrack | Health Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2 class="logo">Medi<span>Track</span></h2>
+
+    <nav>
+        <a href="#dashboard" class="active">▦ Dashboard</a>
+        <a href="#medicines">💊 Medicines</a>
+        <a href="#health">♡ Health Records</a>
+        <a href="#appointments">▣ Appointments</a>
+    </nav>
+
+    <div class="side-note">
+        <div>❤️</div>
+        <h3>Your health matters.</h3>
+        <p>Small steps towards a healthier life.</p>
+    </div>
+</aside>
+
+<main class="main" id="dashboard">
+
+    <header>
+        <div>
+            <h1>Health Dashboard 👋</h1>
+            <p>Welcome to your personal health companion.</p>
+        </div>
+        <div class="today" id="today"></div>
+    </header>
+
+    <section class="banner">
+        <div>
+            <span>YOUR WELLNESS JOURNEY</span>
+            <h2>Take care of yourself.</h2>
+            <p>Stay organized. Stay healthy. Stay consistent.</p>
+        </div>
+        <div class="banner-icon">🩺</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>💊 Total Medicines</span>
+            <h2 id="medicineCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>📅 Appointments</span>
+            <h2 id="appointmentCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>♡ Health Records</span>
+            <h2 id="recordCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>⏰ Today's Reminders</span>
+            <h2 id="reminderCount">0</h2>
+        </div>
+    </section>
+
+    <section class="section" id="medicines">
+        <div class="heading">
+            <div>
+                <h2>Medicine Manager 💊</h2>
+                <p>Manage your medicines and reminders.</p>
+            </div>
+        </div>
+
+        <form id="medicineForm" class="form-grid">
+            <input id="medName" placeholder="Medicine name" required>
+            <input id="dosage" placeholder="Dosage (e.g. 1 tablet)" required>
+            <input id="medTime" type="time" required>
+            <input id="medDate" type="date" required>
+            <button type="submit">+ Add Medicine</button>
+        </form>
+
+        <div id="medicineList"></div>
+    </section>
+
+    <section class="section" id="health">
+        <div class="heading">
+            <div>
+                <h2>Health Records ❤️</h2>
+                <p>Record your health measurements manually.</p>
+            </div>
+        </div>
+
+        <form id="healthForm" class="form-grid">
+            <select id="healthType" required>
+                <option value="">Select parameter</option>
+                <option value="Blood Pressure">Blood Pressure</option>
+                <option value="Blood Glucose">Blood Glucose</option>
+                <option value="Heart Rate">Heart Rate</option>
+                <option value="Weight">Weight</option>
+            </select>
+
+            <input id="healthValue" placeholder="Value (e.g. 120/80)" required>
+            <input id="healthUnit" placeholder="Unit (e.g. mmHg, bpm)" required>
+            <input id="healthDate" type="date" required>
+            <button type="submit">+ Save Record</button>
+        </form>
+
+        <div id="healthList"></div>
+        <p class="disclaimer">
+            These are manually entered records, not medical diagnoses.
+            Consult a qualified healthcare professional for interpretation.
+        </p>
+    </section>
+
+    <section class="section" id="appointments">
+        <div class="heading">
+            <div>
+                <h2>Appointments 📅</h2>
+                <p>Keep track of your doctor visits.</p>
+            </div>
+        </div>
+
+        <form id="appointmentForm" class="form-grid">
+            <input id="doctorName" placeholder="Doctor's name" required>
+            <input id="hospital" placeholder="Hospital / Clinic" required>
+            <input id="appointmentDate" type="date" required>
+            <input id="appointmentTime" type="time" required>
+            <button type="submit">+ Add Appointment</button>
+        </form>
+
+        <div id="appointmentList"></div>
+    </section>
+
+    <footer>
+        MediTrack © 2026 | Your health, your priority ❤️
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
